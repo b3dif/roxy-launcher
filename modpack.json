@@ -67,7 +67,7 @@
     { "slug": "notenoughcrashes" },
     { "slug": "fastquit" },
     { "slug": "smooth-swapping" },
-    { "slug": "borderless-fullscreen" },
+    { "slug": "borderless-fullscreen", "skipMc": ["26.1"] },
     { "slug": "pack-manager" },
     { "slug": "simple-voice-chat" },
     { "slug": "cit-resewn-continuation" },
