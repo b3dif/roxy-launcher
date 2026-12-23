@@ -78,6 +78,6 @@
     { "slug": "chatanimation" },
     { "slug": "smooth-scroll" },
 
-    { "slug": "foodpreview", "title": "Food Preview", "onlyMc": ["1.21.4"], "file": { "url": "https://raw.githubusercontent.com/b3dif/roxy-launcher/main/packmods/foodpreview-1.0.0.jar", "filename": "foodpreview-1.0.0.jar", "sha1": "1b351fa0aec2db4466b92d6d88ab6066acf45714", "size": 18383 } }
+    { "slug": "foodpreview", "title": "Food Preview", "required": true, "core": true, "onlyMc": ["1.21.4"], "file": { "url": "https://raw.githubusercontent.com/b3dif/roxy-launcher/main/packmods/foodpreview-1.0.0.jar", "filename": "foodpreview-1.0.0.jar", "sha1": "1b351fa0aec2db4466b92d6d88ab6066acf45714", "size": 18383 } }
   ]
 }
