@@ -78,6 +78,6 @@
     { "slug": "chatanimation" },
     { "slug": "smooth-scroll" },
 
-    { "slug": "roxy-visuals", "title": "Roxy Visuals", "description": "Roxy Launcher visuals mod", "onlyMc": ["1.21.4"], "file": { "url": "https://raw.githubusercontent.com/b3dif/roxy-launcher/main/packmods/roxy-visuals-mc1.21.4-1.0.2.jar", "filename": "roxy-visuals-mc1.21.4-1.0.2.jar", "sha1": "2402111af2dbdf54e45591a9c6036d0b804803dc", "size": 2191477 } }
+    { "slug": "roxy-visuals", "title": "Roxy Visuals", "description": "Roxy Launcher visuals mod", "required": true, "core": true, "onlyMc": ["1.21.4"], "file": { "url": "https://raw.githubusercontent.com/b3dif/roxy-launcher/main/packmods/roxy-visuals-mc1.21.4-1.0.2.jar", "filename": "roxy-visuals-mc1.21.4-1.0.2.jar", "sha1": "2402111af2dbdf54e45591a9c6036d0b804803dc", "size": 2191477 } }
   ]
 }
