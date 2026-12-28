@@ -18,11 +18,11 @@
 
     { "slug": "c2me-fabric" },
     { "slug": "ferrite-core" },
-    { "slug": "moreculling" },
+    { "slug": "moreculling", "newestMc": ["26.2"] },
     { "slug": "sodium-extra" },
     { "slug": "reeses-sodium-options" },
     { "slug": "scalablelux" },
-    { "slug": "asyncparticles" },
+    { "slug": "asyncparticles", "skipMc": ["1.21.9", "1.21.10"] },
     { "slug": "async-pack-scan" },
     { "slug": "better-block-entities" },
     { "slug": "entity-view-distance" },
@@ -78,6 +78,18 @@
     { "slug": "chatanimation" },
     { "slug": "smooth-scroll" },
 
-    { "slug": "roxy-visuals", "title": "Roxy Visuals", "description": "Roxy Launcher visuals mod", "required": true, "core": true, "onlyMc": ["1.21.4"], "file": { "url": "https://raw.githubusercontent.com/b3dif/roxy-launcher/main/packmods/roxy-visuals-mc1.21.4-1.0.2-r2.jar", "filename": "roxy-visuals-mc1.21.4-1.0.2-r2.jar", "sha1": "ed562741381e44a76ae2e59b7458960f38751f9e", "size": 2190854 } }
+    { "slug": "roxy-visuals", "title": "Roxy Visuals", "description": "Roxy Launcher visuals mod", "required": true, "core": true, "onlyMc": ["1.21.4"], "file": { "url": "https://raw.githubusercontent.com/b3dif/roxy-launcher/main/packmods/roxy-visuals-mc1.21.4-1.0.2-r2.jar", "filename": "roxy-visuals-mc1.21.4-1.0.2-r2.jar", "sha1": "ed562741381e44a76ae2e59b7458960f38751f9e", "size": 2190854 } },
+
+    { "slug": "roxy-client", "title": "Roxy Client", "description": "Visual settings in one menu: HUD, brightness, cooldowns, own nametag and more", "onlyMc": ["1.21.4"], "file": { "url": "https://raw.githubusercontent.com/b3dif/roxy-launcher/main/packmods/roxy-mods-mc1.21.4-1.1.0.jar", "filename": "roxy-mods-mc1.21.4-1.1.0.jar", "sha1": "684fb31563d61c1587989db6263fbc8f74f977d7", "size": 112526 }, "files": [
+      { "onlyMc": ["1.21.4"], "url": "https://raw.githubusercontent.com/b3dif/roxy-launcher/main/packmods/roxy-mods-mc1.21.4-1.1.0.jar", "filename": "roxy-mods-mc1.21.4-1.1.0.jar", "sha1": "684fb31563d61c1587989db6263fbc8f74f977d7", "size": 112526 },
+      { "onlyMc": ["1.21.5"], "url": "https://raw.githubusercontent.com/b3dif/roxy-launcher/main/packmods/roxy-mods-mc1.21.5-1.1.0.jar", "filename": "roxy-mods-mc1.21.5-1.1.0.jar", "sha1": "ce4bbd77ff9d27d6f4fe4a90303e8f5aa994fb59", "size": 109772 },
+      { "onlyMc": ["1.21.6", "1.21.7", "1.21.8"], "url": "https://raw.githubusercontent.com/b3dif/roxy-launcher/main/packmods/roxy-mods-mc1.21.8-1.1.0.jar", "filename": "roxy-mods-mc1.21.8-1.1.0.jar", "sha1": "b144649dbee269c343a368b8dd551c2971120265", "size": 109697 },
+      { "onlyMc": ["1.21.9", "1.21.10"], "url": "https://raw.githubusercontent.com/b3dif/roxy-launcher/main/packmods/roxy-mods-mc1.21.10-1.1.0.jar", "filename": "roxy-mods-mc1.21.10-1.1.0.jar", "sha1": "7d9af2a15d5938a7067c55d54869b1a5489603c0", "size": 111405 },
+      { "onlyMc": ["1.21.11"], "url": "https://raw.githubusercontent.com/b3dif/roxy-launcher/main/packmods/roxy-mods-mc1.21.11-1.1.0.jar", "filename": "roxy-mods-mc1.21.11-1.1.0.jar", "sha1": "3feed811670ba6757a708c8d897e5a07e51841cb", "size": 110740 },
+      { "onlyMc": ["26.1"], "url": "https://raw.githubusercontent.com/b3dif/roxy-launcher/main/packmods/roxy-mods-mc26.1.2-1.1.0.jar", "filename": "roxy-mods-mc26.1.2-1.1.0.jar", "sha1": "116d4474b5cb52bf1507c22c51e7ae1c640447c6", "size": 107884 },
+      { "onlyMc": ["26.2"], "url": "https://raw.githubusercontent.com/b3dif/roxy-launcher/main/packmods/roxy-mods-mc26.2-1.1.0.jar", "filename": "roxy-mods-mc26.2-1.1.0.jar", "sha1": "89aae70e217fc141fa27ff4b48fba48b4f674e42", "size": 108613 },
+      { "onlyMc": ["26.3"], "url": "https://raw.githubusercontent.com/b3dif/roxy-launcher/main/packmods/roxy-mods-mc26.3-1.1.0.jar", "filename": "roxy-mods-mc26.3-1.1.0.jar", "sha1": "3113f3eca7264b6ad07fa8a709ff66fd5af60cc5", "size": 108576 },
+      { "onlyMc": ["26.4"], "url": "https://raw.githubusercontent.com/b3dif/roxy-launcher/main/packmods/roxy-mods-mc26.4.1-1.1.0.jar", "filename": "roxy-mods-mc26.4.1-1.1.0.jar", "sha1": "d29ac2a686fd1bce82ab0c276ffa6afafbcdbac9", "size": 108371 }
+    ] }
   ]
 }
